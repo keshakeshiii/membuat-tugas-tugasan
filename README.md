@@ -1,5 +1,10 @@
 # membuat-tugas-tugasan
 ini adalah tugas tugasan
+
+Nama Nisye Syaharani
+NRP 6032261184
+
+
 [Uploading CRISP_DM_Nisye_Syaharani_6032261184.ipynb…]()
 {
   "cells": [
